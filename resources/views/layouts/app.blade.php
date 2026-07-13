@@ -333,12 +333,22 @@
                 </div>
             </div>
 
-            {{-- Footer Bottom --}}
-            <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-500">
-                <p>© {{ date('Y') }} CV. Ekiindo Tegal. Hak cipta dilindungi undang-undang.</p>
-                <div class="flex items-center gap-4">
-                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-lock text-green-500"></i> SSL Secured</span>
-                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-green-500"></i> PCI-DSS</span>
+            {{-- Footer Bottom: UHN --}}
+            <div class="border-t border-white/10 pt-6 pb-2">
+                <div class="flex items-center justify-between gap-4">
+                    {{-- Left: Logo + University --}}
+                    <div class="flex items-center gap-3 min-w-0">
+                        <img src="{{ asset('images/logo-uhn.png') }}" alt="Logo UHN" class="w-10 h-10 rounded-lg shadow-sm flex-shrink-0 object-contain bg-white/10 p-1">
+                        <div class="min-w-0">
+                            <p class="text-[11px] sm:text-xs font-bold text-white/80 uppercase tracking-wide leading-tight truncate">Universitas Harkat Negeri</p>
+                            <p class="text-[10px] sm:text-[11px] text-white/40 uppercase tracking-wider leading-tight mt-0.5 truncate">Prodi Teknik Komputer</p>
+                        </div>
+                    </div>
+                    {{-- Right: Copyright --}}
+                    <div class="text-right flex-shrink-0">
+                        <p class="text-[11px] sm:text-xs font-semibold text-white/70">© {{ date('Y') }} Tugas Akhir</p>
+                        <p class="text-[10px] sm:text-[11px] text-white/40 uppercase tracking-wider mt-0.5">All Rights Reserved</p>
+                    </div>
                 </div>
             </div>
         </div>

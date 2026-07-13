@@ -77,10 +77,7 @@
             </div>
         </div>
 
-        {{-- Bottom --}}
-        <div class="px-8 pb-8 pt-4 text-center text-xs text-slate-400 flex-shrink-0">
-            © {{ date('Y') }} CV. Ekiindo Tegal · Hak cipta dilindungi
-        </div>
+        @include('partials.footer-uhn')
     </div>
 
     {{-- RIGHT: Hero Image Side --}}
